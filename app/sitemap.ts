@@ -14,6 +14,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/work/window-to-the-soul`, lastModified: new Date(), changeFrequency: 'yearly', priority: 0.7 },
     { url: `${SITE_URL}/work/bt-urban-ar`, lastModified: new Date(), changeFrequency: 'yearly', priority: 0.7 },
     { url: `${SITE_URL}/work/construct-ar`, lastModified: new Date(), changeFrequency: 'yearly', priority: 0.7 },
+    { url: `${SITE_URL}/work/roc-xr`, lastModified: new Date(), changeFrequency: 'yearly', priority: 0.7 },
     { url: `${SITE_URL}/work/dock-stories`, lastModified: new Date(), changeFrequency: 'yearly', priority: 0.6 },
     { url: `${SITE_URL}/work/sammys-christmas-adventure`, lastModified: new Date(), changeFrequency: 'yearly', priority: 0.6 },
     { url: `${SITE_URL}/work/trailmakers`, lastModified: new Date(), changeFrequency: 'yearly', priority: 0.6 },

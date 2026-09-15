@@ -1,6 +1,7 @@
 import type { NavLinkItem } from '@/components/Nav/types';
 
 export const workProjectLinks: NavLinkItem[] = [
+  { href: '/work/roc-xr', label: 'ROC XR', icons: ['virtual-reality', 'anchor', 'lightning'] },
   { href: '/work/cambridge-tech-enabled-care-services', label: 'Cambridge Tech Enabled Care Services', icons: ['virtual-reality', 'globe', 'users'] },
   { href: '/work/sipswich', label: "Sip'Swich", icons: ['device-mobile', 'path', 'users'] },
   { href: '/work/trailmakers', label: 'Trailmakers', icons: ['brain', 'sparkle', 'path'] },
