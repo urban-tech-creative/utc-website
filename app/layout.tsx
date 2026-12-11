@@ -1,6 +1,7 @@
 import SiteHeader from '@/components/SiteHeader';
 // import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import CookieConsent from "@/components/CookieConsent/CookieConsent";
 import "./globals.css";
 import { Recursive } from "next/font/google";
 import type { Metadata } from "next";
@@ -92,6 +93,7 @@ export default function RootLayout(
           {children}
         </main>
         <Footer />
+        <CookieConsent />
       </body>
     </html>
   );
