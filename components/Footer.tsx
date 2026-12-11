@@ -1,6 +1,7 @@
 import clsx from 'clsx';
 import Icon from './Icon/Icon';
 import Pressable from './Pressable/Pressable';
+import CookieSettingsButton from './CookieConsent/CookieSettingsButton';
 
 export const FOOTER_DATA_TESTID = 'Footer';
 
@@ -23,6 +24,10 @@ export default function Footer() {
       <div className='ml-4 sm:ml-6 flex items-center gap-1'>
         <Icon name="copyright" size={16} weight="bold" />
         {new Date().getFullYear()} Urban Tech Creative
+        <Pressable href="/cookies" className="ml-4 hover:text-white transition-colors duration-200">
+          Cookies
+        </Pressable>
+        <CookieSettingsButton className="ml-4 hover:text-white transition-colors duration-200 cursor-pointer" />
       </div>
       <div className={clsx(
         'ml-4 sm:ml-auto mr-10',
